@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sk-sewing-machine.github.io/SAHEB_KHAN/sitemap.xml
