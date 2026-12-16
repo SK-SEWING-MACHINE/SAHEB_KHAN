@@ -3,8 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- SECURITY: Content Security Policy (meta version; also set as an HTTP header on your host, see notes) -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.google.com; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<!-- SECURITY: Content-Security-Policy (meta version; also set the same policy as an HTTP header on your host).
+     The hash in script-src whitelists the auto-reload script VS Code Live Server / Five Server injects (dev only).
+     The ws://127.0.0.1:5500 + ws://localhost:5500 entries in connect-src allow its live-reload WebSocket (dev only).
+     On GitHub Pages nothing injects that script and nothing connects to those sockets, so production stays strict. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-vvt4KWwuNr51XfE5m+hzeNEGhiOfZzG97ccfqGsPwvE='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.google.com; connect-src 'self' ws://127.0.0.1:5500 ws://localhost:5500; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="format-detection" content="telephone=no">
 <title>SK Sewing Machine | SAHEB KHAN Sewing Machine Sales &amp; Repair in Neredmet, Hyderabad</title>
@@ -20,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
-<link rel="icon" href="./images/domestic-sewing-machine.png" type="image/png">
+<link rel="icon" href="./images/domastic.png" type="image/png">
 
 <script type="application/ld+json">
 {
@@ -559,7 +562,7 @@ h1,h2,h3,h4{font-family:var(--f-display);color:var(--navy);font-weight:700;line-
         <div class="service-card reveal"><div class="service-icon"><svg><use href="#ic-wrench"/></svg></div><h3>Sewing Machine Repair</h3><p>Fast, accurate diagnosis and repair for skipped stitches, jams, tension issues and mechanical faults.</p></div>
         <div class="service-card reveal"><div class="service-icon"><svg><use href="#ic-gear"/></svg></div><h3>Sewing Machine Servicing</h3><p>Routine oiling, cleaning and calibration to keep your machine running smoothly for longer.</p></div>
         <div class="service-card reveal"><div class="service-icon"><svg><use href="#ic-shield"/></svg></div><h3>Machine Maintenance</h3><p>Preventive maintenance plans that catch small issues before they become costly breakdowns.</p></div>
-        <div class="service-card reveal"><div class="service-icon"><img src="./images/domestic-sewing-machine.png" alt="" width="27" height="27" loading="lazy"></div><h3>New Sewing Machine Sales</h3><p>A curated range of domestic, electric and industrial machines to suit your budget and use case.</p></div>
+        <div class="service-card reveal"><div class="service-icon"><img src="./images/domestic.png" alt="" width="27" height="27" loading="lazy"></div><h3>New Sewing Machine Sales</h3><p>A curated range of domestic, electric and industrial machines to suit your budget and use case.</p></div>
         <div class="service-card reveal"><div class="service-icon"><svg><use href="#ic-box"/></svg></div><h3>Spare Parts</h3><p>Genuine bobbins, needles, belts, plates and other spare parts for most sewing machine brands.</p></div>
         <div class="service-card reveal"><div class="service-icon"><svg><use href="#ic-bolt"/></svg></div><h3>Motor &amp; Electrical Repairs</h3><p>Motor replacements, rewiring and electrical fault fixing for electric and industrial machines.</p></div>
         <div class="service-card reveal"><div class="service-icon"><svg><use href="#ic-factory"/></svg></div><h3>Industrial Machine Service</h3><p>On-site and workshop servicing for industrial units used by tailors, boutiques and garment units.</p></div>
@@ -704,7 +707,7 @@ h1,h2,h3,h4{font-family:var(--f-display);color:var(--navy);font-weight:700;line-
         <span class="cap">Repair Work</span>
     </div>
 
-        <div class="gallery-item g3"><svg><use href="./images/spare-parts.png"/></svg><span class="cap">Workshop Area</span></div>
+        <div class="gallery-item g3"><svg><use href="#ic-wrench"/></svg><span class="cap">Workshop Area</span></div>
         <div class="gallery-item g4 tall"><svg><use href="#ic-factory"/></svg><span class="cap">Industrial Service</span></div>
         <div class="gallery-item g5"><svg><use href="#ic-box"/></svg><span class="cap">Spare Parts</span></div>
         <div class="gallery-item g6"><svg><use href="#ic-home"/></svg><span class="cap">Customer Deliveries</span></div>
@@ -817,7 +820,7 @@ h1,h2,h3,h4{font-family:var(--f-display);color:var(--navy);font-weight:700;line-
     <div class="footer-grid">
       <div>
         <div class="footer-brand">
-          <span class="brand-mark"><img src="./images/domestic-sewing-machine.png" alt="" width="26" height="26" loading="lazy"></span>
+          <span class="brand-mark"><img src="./images/domestic.png" alt="" width="26" height="26" loading="lazy"></span>
           <span class="brand-text"><span class="name">S K Sewing Machines</span><br><span class="tag">Services &amp; Sales</span></span>
         </div>
         <p class="desc">Trusted sewing machine sales, repair and servicing in Neredmet, Hyderabad — for homes, tailors, boutiques and businesses.</p>
